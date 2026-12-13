@@ -14,7 +14,7 @@ App.jsx manages the saved theme. Navbar.jsx tracks section links. Profile.jsx co
 
 Repositories.jsx loads the three most recently pushed public repositories from GitHub.
 
-The local site runs at http://localhost:5173/IT252_WEBPROG_Midterms/ by default. Git ignores the original HTML folder.
+The local site runs at http://localhost:5173/IT252_WEBPROG_PORTFOLIO/ by default. Git ignores the original HTML folder.
 
 ## Manual GitHub Pages deployment
 
