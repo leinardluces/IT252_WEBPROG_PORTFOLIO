@@ -1,0 +1,46 @@
+﻿@import "tailwindcss";
+
+@import "@fontsource/archivo/latin-900.css";
+@import "@fontsource/lexend-exa/latin-600.css";
+
+:root {
+  --paper: #f6f3ec;
+  --ink: #171615;
+  --red: #b5101d;
+  scroll-padding-top: 5rem;
+}
+[data-theme="dark"] {
+  --paper: #191817;
+  --ink: #f6f3ec;
+  --red: #ff636b;
+  color-scheme: dark;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+}
+.wrap { width: min(88%, 1160px); margin-inline: auto; }
+.accent { color: var(--red); }
+.label {
+  font: 600 .72rem/1.4 'Lexend Exa', sans-serif;
+  text-transform: uppercase;
+}
+h1, h2, h3:not(.label) {
+  font-family: Archivo, Arial, sans-serif;
+  font-weight: 900;
+}
+h1, h2 {
+  text-transform: uppercase;
+  letter-spacing: -.065em;
+  line-height: .9;
+}
+h1 { font-size: clamp(2.7rem, 16vw, 7.6rem); }
+h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.cta { display: inline-block; background: #b5101d; color: white; padding: 1.15rem 1.45rem; }
+button:hover, a:hover { text-decoration: underline; text-underline-offset: .25em; }
+.cta:hover { background: #86111c; }
+@media (min-width: 48rem) { h1 { font-size: min(9.7vw, 7.6rem); } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
