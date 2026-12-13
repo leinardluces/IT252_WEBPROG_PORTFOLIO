@@ -1,6 +1,6 @@
-﻿import { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import Navbar from './components/Navbar'
-import { Hero, About, Contact } from './components/Profile'
+import { Hero, Contact, Footer } from './components/Profile'
 import Projects from './components/Projects'
 
 export default function App() {
@@ -18,12 +18,14 @@ export default function App() {
   return (
     <>
       <Navbar dark={dark} toggleTheme={() => setDark(value => !value)} />
-      <main className="wrap">
+      <main>
         <Hero />
-        <About />
+        <div className="stripes" aria-hidden="true" />
         <Projects />
+        <div className="stripes" aria-hidden="true" />
+        <Contact />
       </main>
-      <Contact />
+      <Footer />
     </>
   )
 }

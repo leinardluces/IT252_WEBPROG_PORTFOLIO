@@ -27,7 +27,7 @@ export default function Repositories() {
   return (
     <aside className="mt-12">
       <div className="label mb-4 flex flex-wrap justify-between gap-4">
-        <h3 className="label">Recent GitHub activity</h3>
+        <h3 className="label">Latest repositories</h3>
         <a className="accent" href="https://github.com/leinardluces?tab=repositories">All repositories ↗</a>
       </div>
       <p role="status">{status}</p>
@@ -36,7 +36,7 @@ export default function Repositories() {
           <li key={id} className="border-t border-current/25">
             <a href={html_url} className="flex flex-wrap items-center justify-between gap-2 py-4">
               <strong className="wrap-anywhere">{name} ↗</strong>
-              <span className="label">{language}</span>
+              {language && language !== 'JavaScript' && <span className="label">{language}</span>}
             </a>
           </li>
         ))}

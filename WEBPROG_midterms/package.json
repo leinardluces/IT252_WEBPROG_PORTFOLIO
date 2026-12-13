@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource/archivo": "^5.3.1",
-    "@fontsource/lexend-exa": "^5.3.1",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/goldman": "^5.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

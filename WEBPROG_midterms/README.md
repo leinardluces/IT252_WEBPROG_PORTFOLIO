@@ -10,10 +10,24 @@ npm run build
 npm run preview
 ```
 
-App.jsx manages the saved theme. Navbar.jsx handles mobile navigation. Profile.jsx contains the introduction, skills and contact links. Projects.jsx filters course projects and opens native dialogs.
+App.jsx manages the saved theme. Navbar.jsx tracks section links. Profile.jsx contains the introduction, skills, email draft form and footer. Projects.jsx filters course projects and opens native dialogs.
 
-The Pages workflow publishes dist on pushes to main. Select GitHub Actions as the Pages source. The Vite base matches the repository name.
-
-Repositories.jsx loads the three most recently pushed public repositories from GitHub. Add a source URL to a project in Projects.jsx to replace its demo request link.
+Repositories.jsx loads the three most recently pushed public repositories from GitHub.
 
 The local site runs at http://localhost:5173/IT252_WEBPROG_Midterms/ by default. Git ignores the original HTML folder.
+
+## Manual GitHub Pages deployment
+
+Run these commands from WEBPROG_midterms to check the site locally.
+
+```sh
+npm run lint
+npm run build
+npm run preview
+```
+
+Stop the preview with Ctrl+C. When you are ready to publish publicly, run `npx gh-pages -d dist` to push the built files to the gh-pages branch on origin.
+
+For the first deployment, open the repository's Settings > Pages. Choose **Deploy from a branch**, select **gh-pages** and **/(root)**, then save.
+
+Repeat the build and publish commands for updates. Pushing to main alone will not deploy the portfolio.
