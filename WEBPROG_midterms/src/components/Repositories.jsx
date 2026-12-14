@@ -1,5 +1,10 @@
 ﻿import { useEffect, useState } from 'react'
 
+const pushTime = new Intl.DateTimeFormat(undefined, {
+  dateStyle: 'medium',
+  timeStyle: 'short',
+})
+
 export default function Repositories() {
   const [repos, setRepos] = useState([])
   const [status, setStatus] = useState('Loading repositories…')
@@ -32,11 +37,16 @@ export default function Repositories() {
       </div>
       <p role="status">{status}</p>
       <ul>
-        {repos.map(({ id, html_url, name, language }) => (
+        {repos.map(({ id, html_url, name, language, pushed_at }) => (
           <li key={id} className="border-t border-current/25">
             <a href={html_url} className="flex flex-wrap items-center justify-between gap-2 py-4">
               <strong className="wrap-anywhere">{name} ↗</strong>
               {language && language !== 'JavaScript' && <span className="label">{language}</span>}
+              {pushed_at && (
+                <time dateTime={pushed_at} className="text-sm sm:ml-auto sm:text-right">
+                  Last pushed {pushTime.format(new Date(pushed_at))}
+                </time>
+              )}
             </a>
           </li>
         ))}
