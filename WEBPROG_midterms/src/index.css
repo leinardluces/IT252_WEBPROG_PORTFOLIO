@@ -10,11 +10,6 @@
   font-display: swap;
 }
 
-/* =========================================================
-   Leinard Luces – Personal Profile
-   Light theme is the default; dark theme via [data-theme="dark"]
-   ========================================================= */
-
 :root {
   --bg: #F4F2EE;
   --card: #EFEDE8;
@@ -393,10 +388,6 @@ img { display: block; max-width: 100%; }
   .slide, .dot span, .hoverable, body { transition: none; }
 }
 
-
-/* =========================================================
-   One-page portfolio (portfolio.html)
-   ========================================================= */
 .one-page section[id] { scroll-margin-top: 20px; }
 
 .accent { color: var(--accent); }
